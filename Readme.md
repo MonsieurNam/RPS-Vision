@@ -40,8 +40,8 @@ Dự án này là một minh chứng thực tế về quy trình xây dựng m�
 
 **a. Clone repository này về máy:**
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/MonsieurNam/RPS-Vision.git
+cd RPS-Vision
 ```
 
 **b. Tạo và kích hoạt môi trường ảo (khuyến khích):**
@@ -59,23 +59,14 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
-*(Nếu chưa có file `requirements.txt`, hãy tạo nó với nội dung sau):*
-```txt
-opencv-python
-mediapipe
-scikit-learn
-pandas
-joblib
-numpy
-tqdm
-```
 
 ### 3. Chuẩn bị Dữ liệu và Huấn luyện Mô hình
 
 **a. Tải Dataset:**
-Tải và giải nén 2 bộ dữ liệu sau vào thư mục `tmp/` trong dự án:
--   **Train set**: [rps.zip](https://storage.googleapis.com/tensorflow-1-public/course2/week4/rps.zip)
--   **Test set**: [rps-test-set.zip](https://storage.googleapis.com/tensorflow-1-public/course2/week4/rps-test-set.zip)
+Chạy file
+```bash
+python prepare_data.py
+```
 
 Sau khi giải nén, cấu trúc thư mục của bạn sẽ trông như sau:
 ```
@@ -88,7 +79,7 @@ RPS_Project/
 **b. Huấn luyện Mô hình:**
 Chạy script sau từ thư mục gốc của dự án. Script này sẽ đọc dữ liệu ảnh, trích xuất landmarks, chuẩn hóa (bao gồm cả việc làm bất biến với góc xoay), huấn luyện mô hình SVM và lưu lại.
 ```bash
-python src/train_rps_classifier_v3.py
+python src/training_SVM.py
 ```
 Sau khi chạy xong, bạn sẽ có các file model trong thư mục `models/`.
 
@@ -119,10 +110,11 @@ RPS_Project/
 ├── data/                  # Chứa dataset landmarks đã được xử lý (tự động tạo)
 ├── models/                # Chứa model và encoder đã huấn luyện (tự động tạo)
 ├── src/
-│   ├── train_rps_classifier_v3.py   # Script để huấn luyện model cuối cùng
+│   ├── training_SVM.py   # Script để huấn luyện model cuối cùng
 │   └── main_app_optimized.py      # File ứng dụng chính, đã tối ưu hóa
 ├── tmp/                     # Chứa dataset ảnh gốc (cần tải về)
 └── README.md                # File hướng dẫn này
+└── prepare_data.py         # File tải và giải nén dataset
 ```
 
 ## 🧠 Nguyên lý Hoạt động
