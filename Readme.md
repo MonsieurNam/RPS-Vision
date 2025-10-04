@@ -2,13 +2,13 @@
 
   <!--  demo  -->
 
-## 📜 Giới thiệu
+##  Giới thiệu
 
 Đây là một dự án ứng dụng Trí tuệ Nhân tạo (AI) để xây dựng một trò chơi Oẳn-Tù-Tì (Kéo-Búa-Bao) có thể chơi được bởi nhiều người trong thời gian thực. Ứng dụng sử dụng camera từ điện thoại thông qua app IP Webcam, nhận diện cử chỉ tay của người chơi bằng MediaPipe, và xác định người thắng/thua dựa trên mô hình Machine Learning đã được huấn luyện.
 
 Dự án này là một minh chứng thực tế về quy trình xây dựng một sản phẩm AI hoàn chỉnh: từ thu thập và xử lý dữ liệu, huấn luyện mô hình, cho đến triển khai một ứng dụng tương tác, tối ưu hóa hiệu năng.
 
-### ✨ Các tính năng chính
+###  Các tính năng chính
 
 -   **Nhận dạng Real-time**: Phân tích và nhận dạng cử chỉ tay trực tiếp từ luồng video.
 -   **Hỗ trợ Nhiều người chơi**: Tự động phát hiện, theo dõi và gán ID cho nhiều người chơi trong khung hình.
@@ -17,7 +17,7 @@ Dự án này là một minh chứng thực tế về quy trình xây dựng m�
 -   **Máy trạng thái (State Machine)**: Quản lý vòng chơi một cách tự động (Chờ, Sẵn sàng, Ra kéo, Kết quả).
 -   **Tối ưu hóa cho CPU**: Áp dụng các kỹ thuật như Frame Skipping và Threading để đảm bảo ứng dụng chạy mượt mà trên nhiều cấu hình máy.
 
-## 🛠️ Công nghệ sử dụng
+##  Công nghệ sử dụng
 
 -   **Ngôn ngữ**: Python 3.10+
 -   **Thư viện Thị giác Máy tính**: OpenCV
@@ -26,7 +26,7 @@ Dự án này là một minh chứng thực tế về quy trình xây dựng m�
 -   **Xử lý Dữ liệu**: Pandas, NumPy
 -   **Nguồn Video**: Ứng dụng IP Webcam (Android)
 
-## 🚀 Hướng dẫn Cài đặt và Chạy dự án
+##  Hướng dẫn Cài đặt và Chạy dự án
 
 Để chạy dự án này trên máy của bạn, hãy làm theo các bước sau:
 
@@ -103,7 +103,7 @@ python src/main_app_optimized.py
 ```
 Một cửa sổ sẽ hiện lên, hiển thị video từ camera của bạn. Hãy rủ bạn bè cùng chơi!
 
-## 📂 Cấu trúc Dự án
+##  Cấu trúc Dự án
 
 ```
 RPS_Project/
@@ -117,7 +117,7 @@ RPS_Project/
 └── prepare_data.py         # File tải và giải nén dataset
 ```
 
-## 🧠 Nguyên lý Hoạt động
+##  Nguyên lý Hoạt động
 
 1.  **Trích xuất Đặc trưng (Feature Extraction):** Thay vì dùng ảnh thô, dự án sử dụng MediaPipe để trích xuất 21 điểm landmarks (khớp xương) của bàn tay. Dữ liệu này nhẹ hơn và ít bị ảnh hưởng bởi nền, ánh sáng.
 2.  **Chuẩn hóa Nâng cao (Advanced Normalization):**
@@ -127,10 +127,10 @@ RPS_Project/
 3.  **Mô hình Phân loại**: Một mô hình Support Vector Machine (SVM) được huấn luyện trên dữ liệu landmarks đã chuẩn hóa để phân loại 3 cử chỉ: Kéo, Búa, Bao.
 4.  **Tracking & Game Logic**: Trong thời gian thực, ứng dụng theo dõi vị trí của các bàn tay để gán ID người chơi và áp dụng luật chơi "Odd Man Out" để xác định kết quả.
 
-## 🤝 Đóng góp
+##  Đóng góp
 
 Mọi sự đóng góp đều được chào đón! Nếu bạn có ý tưởng để cải thiện dự án, vui lòng tạo một `Pull Request` hoặc mở một `Issue`.
 
-## 📄 Giấy phép
+##  Giấy phép
 
 Dự án này được cấp phép theo Giấy phép MIT. Xem file `LICENSE` để biết thêm chi tiết.
