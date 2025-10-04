@@ -1,0 +1,11 @@
+numpy==1.26.4
+protobuf==4.25.6
+tensorflow==2.19.0 
+mediapipe
+requests
+tqdm
+scikit-learn
+pandas
+opencv-python
+albumentations
+joblib
